@@ -111,7 +111,13 @@ section {
     gap: 8rem;
     background-color: #060606;
 }
-
+.home-content {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+}
 .home.home-content h1 {
     font: size 6rem;
     font-weight: 700;
@@ -133,7 +139,9 @@ span {
 }
 
 .home-img {
-    border-radius: 50%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
 }
 
 .home-img img {
@@ -149,7 +157,11 @@ span {
     font-size: 1.8rem;
     font-weight: 500;
 }
-
+.social-icons{
+    display:flex;
+    justify-content: center;
+    align-items: center;
+}
 .social-icons a {
     display: inline-flex;
     justify-content: center;
@@ -175,18 +187,21 @@ span {
 }
 
 
+
 .btn {
-    display: incline-block;
+    display: inline-block;
     padding: 1rem 2.8rem;
     background-color: #fff9f9;
     border-radius: 4rem;
     font-size: 1.6rem;
     color: #060606;
     letter-spacing: 0.3rem;
-    font-weight: 600;
+    font-weight: 800;
     border: 2px solid #9c2683;
     transition: 0.3s ease;
     cursor: pointer;
+    justify-content: center;
+    align-items: center;
 }
 
 .btn:hover {
@@ -198,7 +213,7 @@ span {
 
 .typing-text {
     font-size: 34px;
-    font-weight: 600;
+    font-weight: 800;
     min-width: 280px;
 }
 
@@ -285,3 +300,34 @@ before {
 
     }
 }
+
+    .Objective{
+        min-height: 100vh;
+        padding: 5rem 9%;
+        justify-content: center;
+        text-align: center;
+}
+    .Objective h2{
+        font-size: 4rem;
+        margin-bottom: 2rem;
+        font-weight: 700;
+}
+
+    .Objective p{
+        font-size: 1.8rem;
+        max-width: 700px;
+        margin: auto;
+        line-height: 1.6;
+        font-weight: 400;
+        text-align: justify;
+        
+    }
+    .home-content p{
+        font-size: 1.8rem;
+        max-width: 700px;
+        margin: auto;
+        line-height: 1.6;
+        font-weight: 400;
+        text-align: justify;
+        
+    }
